@@ -1,0 +1,24 @@
+=== LAPORAN FILE SYSTEM ===
+Jumlah total file:
+130
+
+Ukuran total setiap folder:
+8.0K	05301425031
+4.0K	combined.txt
+4.0K	computer.desktop
+4.0K	error.log
+0	file_contoh.txt
+4.0K	lubuntu-manual.desktop
+4.0K	MohSyafiqARDilo_05301425031.csv
+4.0K	network.desktop
+4.0K	organize.sh
+4.0K	organize.sh.save.1
+0	output.logcat
+4.0K	report.txt
+4.0K	search.sh
+4.0K	Syafiq
+4.0K	Syafiq_Dilo
+0	Syafiq.txt
+4.0K	trash-can.desktop
+20K	tugas_projek
+4.0K	user-home.desktop
